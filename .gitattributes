@@ -1,0 +1,6 @@
+# Enforce consistent line endings for text files
+* text=auto
+
+# Improve diff readability for markdown and text sources
+*.md diff=markdown
+*.txt diff=markdown
