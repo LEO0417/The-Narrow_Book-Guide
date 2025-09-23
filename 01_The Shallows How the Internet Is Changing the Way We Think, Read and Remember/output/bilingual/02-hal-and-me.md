@@ -277,13 +277,13 @@ HAL 9000 电脑诞生——或者如 HAL 自己谦虚所说，“投入运行”
 - 个人可以采取哪些策略，既使用网络的便利又保护深度阅读能力？
 - 教育机构如何在数字环境中重新培养专注力与延展思考，而不仅训练快速检索？
 
-[^1]: 对应原书注释，见《Notes》中 One 条目第 1 条。
-[^2]: 对应原书注释，见《Notes》中 One 条目第 2 条。
-[^3]: 对应原书注释，见《Notes》中 One 条目第 3 条。
-[^4]: 对应原书注释，见《Notes》中 One 条目第 4 条。
-[^5]: 对应原书注释，见《Notes》中 One 条目第 5 条。
-[^6]: 对应原书注释，见《Notes》中 One 条目第 6 条。
-[^7]: 对应原书注释，见《Notes》中 One 条目第 7 条。
-[^8]: 对应原书注释，见《Notes》中 One 条目第 8 条。
-[^9]: 对应原书注释，见《Notes》中 One 条目第 9 条。
-[^10]: 对应原书注释，见《Notes》中 One 条目第 10 条。
+[^1]: Heather Pringle, “Is Google Making Archaeologists Smarter?,” Beyond Stone & Bone blog (Archaeological Institute of America), February 27, 2009, http://archaeology.org/blog/?p=332.
+[^2]: Clive Thompson, “Your Outboard Brain Knows All,” Wired, October 2007.
+[^3]: Scott Karp, “The Evolution from Linear Thought to Networked Thought,” Publishing 2.0 blog, February 9, 2008, http://publishing2.com/2008/02/09/the-evolution-from-linear-thought-to-networked-thought.
+[^4]: Bruce Friedman, “How Google Is Changing Our Information-Seeking Behavior,” Lab Soft News blog, February 6, 2008, http://labsoftnews.typepad.com/lab_soft_news/2008/02/how-google-is-c.html.
+[^5]: Philip Davis, “Is Google Making Us Stupid? Nope!” The Scholarly Kitchen blog, June 16, 2008, http://scholarlykitchen.sspnet.org/2008/06/16/is-google-making-us-stupid-nope.
+[^6]: Scott Karp, “Connecting the Dots of the Web Revolution,” Publishing 2.0 blog, June 17, 2008, http://publishing2.com/2008/06/17/connecting-the-dots-of-the-web-revolution.
+[^7]: Davis, “Is Google Making Us Stupid? Nope!”
+[^8]: Don Tapscott, “How Digital Technology Has Changed the Brain,” BusinessWeek Online, November 10, 2008, www.businessweek.com/technology/content/nov2008/tc2008117_034517.htm.
+[^9]: Don Tapscott, “How to Teach and Manage ‘Generation Net,’” BusinessWeek Online, November 30, 2008, www.businessweek.com/technology/content/nov2008/tc20081130_713563.htm.
+[^10]: Quoted in Naomi S. Baron, Always On: Language in an Online and Mobile World (Oxford: Oxford University Press, 2008), 204.

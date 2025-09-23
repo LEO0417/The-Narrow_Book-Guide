@@ -458,40 +458,40 @@ That doesn’t mean that we can’t, with concerted effort, once again redirect 
 - 神经可塑性的“副作用”对教育与康复意味着什么？如何平衡新技能训练与旧能力的维护？
 
 
-[^1]: 对应原书注释，见《Notes》中 Two 条目第 1 条。
-[^2]: 对应原书注释，见《Notes》中 Two 条目第 2 条。
-[^3]: 对应原书注释，见《Notes》中 Two 条目第 3 条。
-[^4]: 对应原书注释，见《Notes》中 Two 条目第 4 条。
-[^5]: 对应原书注释，见《Notes》中 Two 条目第 5 条。
-[^6]: 对应原书注释，见《Notes》中 Two 条目第 6 条。
-[^7]: 对应原书注释，见《Notes》中 Two 条目第 7 条。
-[^8]: 对应原书注释，见《Notes》中 Two 条目第 8 条。
-[^9]: 对应原书注释，见《Notes》中 Two 条目第 9 条。
-[^10]: 对应原书注释，见《Notes》中 Two 条目第 10 条。
-[^11]: 对应原书注释，见《Notes》中 Two 条目第 11 条。
-[^12]: 对应原书注释，见《Notes》中 Two 条目第 12 条。
-[^13]: 对应原书注释，见《Notes》中 Two 条目第 13 条。
-[^14]: 对应原书注释，见《Notes》中 Two 条目第 14 条。
-[^15]: 对应原书注释，见《Notes》中 Two 条目第 15 条。
-[^16]: 对应原书注释，见《Notes》中 Two 条目第 16 条。
-[^17]: 对应原书注释，见《Notes》中 Two 条目第 17 条。
-[^18]: 对应原书注释，见《Notes》中 Two 条目第 18 条。
-[^19]: 对应原书注释，见《Notes》中 Two 条目第 19 条。
-[^20]: 对应原书注释，见《Notes》中 Two 条目第 20 条。
-[^21]: 对应原书注释，见《Notes》中 Two 条目第 21 条。
-[^22]: 对应原书注释，见《Notes》中 Two 条目第 22 条。
-[^23]: 对应原书注释，见《Notes》中 Two 条目第 23 条。
-[^24]: 对应原书注释，见《Notes》中 Two 条目第 24 条。
-[^25]: 对应原书注释，见《Notes》中 Two 条目第 25 条。
-[^26]: 对应原书注释，见《Notes》中 Two 条目第 26 条。
-[^27]: 对应原书注释，见《Notes》中 Two 条目第 27 条。
-[^28]: 对应原书注释，见《Notes》中 Two 条目第 28 条。
-[^29]: 对应原书注释，见《Notes》中 Two 条目第 29 条。
-[^30]: 对应原书注释，见《Notes》中 Two 条目第 30 条。
-[^31]: 对应原书注释，见《Notes》中 Two 条目第 31 条。
-[^32]: 对应原书注释，见《Notes》中 Two 条目第 32 条。
-[^33]: 对应原书注释，见《Notes》中 Two 条目第 33 条。
-[^34]: 对应原书注释，见《Notes》中 Two 条目第 34 条。
-[^35]: 对应原书注释，见《Notes》中 Two 条目第 35 条。
-[^36]: 对应原书注释，见《Notes》中 Two 条目第 36 条。
-[^37]: 对应原书注释，见《Notes》中 Two 条目第 37 条。
+[^1]: Sverre Avnskog, “Who Was Rasmus Malling-Hansen?,” Malling-Hansen Society, 2006, www.malling-hansen.org/fileadmin/biography/biography.pdf.
+[^2]: The story of Nietzsche and his typewriter draws from Friedrich A. Kittler, Gramophone, Film, Typewriter (Stanford: Stanford University Press, 1999), 200–203; J. C. Nyíri, “Thinking with a Word Processor,” in Philosophy and the Cognitive Sciences, ed. R. Casati (Vienna: Hölder-Pichler-Tempsky, 1994), 63–74; Christian J. Emden, Nietzsche on Language, Consciousness, and the Body (Champaign: University of Illinois Press, 2005), 27– 29; and Curtis Cate, Friedrich Nietzsche (Woodstock, NY: Overlook, 2005), 315–18.
+[^3]: Joseph LeDoux, Synaptic Self: How Our Brains Become Who We Are (New York: Penguin, 2002), 38–39.
+[^4]: In addition to the 100 billion neurons in our brains, there are about a trillion glial cells, or glia. It was once assumed that glia were inert, essentially providing padding to the neurons. ( Glia means “glue” in Greek.) Over the last two decades, however, neuroscientists have found clues that glia may play important roles in the brain’s functioning. A particularly abundant kind of glial cell, called an astrocyte, appears to release carbon atoms and produce neurotransmitters in response to signals from other cells. Further discoveries about glia may deepen our understanding of the brain’s workings. For a good overview, see Carl Zimmer, “The Dark Matter of the Human Brain,” Discover, September 2009.
+[^5]: J. Z. Young, Doubt and Certainty in Science: A Biologist’s Reflections on the Brain (London: Oxford University Press, 1951), 36.
+[^6]: William James, The Principles of Psychology, vol. 1 (New York: Holt, 1890), 104–6. Translation of Dumont’s essay is from James E. Black and William T. Greenough, “Induction of Pattern in Neural Structure by Experience: Implications for Cognitive Development,” in Advances in Developmental Psychology, vol. 4, ed. Michael E. Lamb, Ann L. Brown, and Barbara Rogoff (Hillsdale, NJ: Erlbaum, 1986), 1.
+[^7]: See Norman Doidge, The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science (New York: Penguin, 2007), 223.
+[^8]: Quoted in Jeffrey M. Schwartz and Sharon Begley, The Mind and the Brain: Neuroplasticity and the Power of Mental Force (New York: Harper Perennial, 2003), 130.
+[^9]: Quoted in Doidge, Brain That Changes Itself, 201.
+[^10]: The Nobel laureate David Hubel made this remark to the neurosurgeon Joseph Boden, report Schwartz and Begley in Mind and the Brain, 25.
+[^11]: Doidge, Brain That Changes Itself, xviii.
+[^12]: A video of the debate between Mailer and McLuhan can be seen at Google Videos: http://video.google.com/videoplay?docid=5470443898801103219.
+[^13]: Schwartz and Begley, Mind and the Brain, 175.
+[^14]: R. L. Paul, H. Goodman, and M. Merzenich, “Alterations in Mechanoreceptor Input to Brodmann’s Areas 1 and 3 of the Postcentral Hand Area of Macaca mulatta after Nerve Section and Regeneration,” Brain Research, 39, no. 1 (April 1972): 1–19.
+[^15]: Quoted in Schwartz and Begley, Mind and the Brain, 177.
+[^16]: James Olds, interview with the author, February 1, 2008.
+[^17]: Graham Lawton, “Is It Worth Going to the Mind Gym?,” New Scientist, January 12, 2008.
+[^18]: The workings of synapses are extraordinarily complicated, influenced by a wide array of chemicals including transmitters like glutamate (which encourages the transfer of electrical signals between neurons) and GABA (gamma-aminobutyric acid, which inhibits the transfer of the signals) and various modulators, like serotonin, dopamine, testosterone, and estrogen, that alter the efficacy of the transmitters. In rare cases, the membranes of neurons fuse, allowing electrical signals to pass without the mediation of synapses. See LeDoux, Synaptic Self, particularly 49–64.
+[^19]: Eric R. Kandel, In Search of Memory: The Emergence of a New Science of Mind (New York: Norton, 2006), 198–207. See also Bruce E. Wexler, Brain and Culture: Neurobiology, Ideology, and Social Change (Cambridge, MA: MIT Press, 2006), 27–29.
+[^20]: Kandel, In Search of Memory, 202–3.
+[^21]: LeDoux, Synaptic Self, 3.
+[^22]: The use of the visual cortex in reading Braille was documented in an experiment undertaken by Alvaro Pascual-Leone in 1993. See Doidge, Brain That Changes Itself, 200.
+[^23]: McGovern Institute for Brain Research, “What Drives Brain Changes in Macular Degeneration?,” press release, March 4, 2009.
+[^24]: Sandra Blakesley, “Missing Limbs, Still Atingle, Are Clues to Changes in the Brain,” New York Times, November 10, 1992.
+[^25]: In some of the most promising experimental treatments for Alzheimer’s disease, currently being tested with considerable success in mice, drugs are used to promote plastic synaptic changes that strengthen memory formation. See J.-S. Guan, S. J. Haggarty, E. Giacometti, et al., “HDAC2 Negatively Regulates Memory Formation and Synaptic Plasticity,” Nature, 459 (May 7, 2009): 55–60.
+[^26]: Mark Hallett, “Neuroplasticity and Rehabilitation,” Journal of Rehabilitation Research and Development, 42, no. 4 (July–August 2005): xvii–xxii.
+[^27]: A. Pascual-Leone, A. Amedi, F. Fregni, and L. B. Merabet, “The Plastic Human Brain Cortex,” Annual Review of Neuroscience, 28 (2005): 377–401.
+[^28]: David J. Buller, Adapting Minds: Evolutionary Psychology and the Persistent Quest for Human Nature (Cambridge, MA: MIT Press, 2005), 136–42.
+[^29]: M. A. Umiltà, L. Escola, I. Instkirveli, et al., “When Pliers Become Fingers in the Monkey Motor System,” Proceedings of the National Academy of Sciences, 105, no. 6 (February 12, 2008): 2209–13. See also Angelo Maravita and Atsushi Iriki, “Tools for the Body (Schema),” Trends in Cognitive Science, 8, no. 2 (February 2004): 79–86.
+[^30]: E. A. Maguire, D. G. Gadian, I. S. Johnsrude, et al., “Navigation-Related Structural Change in the Hippocampi of Taxi Drivers,” Proceedings of the National Academy of Sciences, 97, no. 8 (April 11, 2000): 4398–403. See also E. A. Maguire, H. J. Spiers, C. D. Good, et al., “Navigation Expertise and the Human Hippocampus: A Structural Brain Imaging Analysis,” Hippocampus, 13, no. 2 (2003): 250–59; and Alex Hutchinson, “Global Impositioning Systems,” Walrus, November 2009.
+[^31]: A. Pascual-Leone, D. Nguyet, L. G. Cohen, et al., “Modulation of Muscle Responses Evoked by Transcranial Magnetic Stimulation during the Acquisition of New Fine Motor Skills,” Journal of Neurophysiology, 74, no. 3 (1995): 1037–45. See also Doidge, Brain That Changes Itself, 200–202.
+[^32]: Michael Greenberg, “Just Remember This,” New York Review of Books, December 4, 2008.
+[^33]: Doidge, Brain That Changes Itself, 317.
+[^34]: Ibid., 108.
+[^35]: Pascual-Leone et al., “Plastic Human Brain Cortex.” See also Sharon Begley, Train Your Mind, Change Your Brain: How a New Science Reveals Our Extraordinary Potential to Transform Ourselves (New York: Ballantine, 2007), 244.
+[^36]: Doidge, Brain That Changes Itself, 59.
+[^37]: Schwartz and Begley, Mind and the Brain, 201.

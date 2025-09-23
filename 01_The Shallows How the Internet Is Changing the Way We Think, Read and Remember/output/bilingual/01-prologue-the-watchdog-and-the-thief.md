@@ -96,9 +96,9 @@ Not even McLuhan could have foreseen the feast that the Internet has laid before
 - 互联网时代有哪些现象能验证或挑战“媒介即信息”的判断？
 - 面对高度便利的屏幕媒介，我们可以采取哪些个人或教育策略来保持对其影响的警觉？
 
-[^1]: 对应原书注释，见《Notes》中 Prologue 条目第 1 条。
-[^2]: 对应原书注释，见《Notes》中 Prologue 条目第 2 条。
-[^3]: 对应原书注释，见《Notes》中 Prologue 条目第 3 条。
-[^4]: 对应原书注释，见《Notes》中 Prologue 条目第 4 条。
-[^5]: 对应原书注释，见《Notes》中 Prologue 条目第 5 条。
-[^6]: 对应原书注释，见《Notes》中 Prologue 条目第 6 条。
+[^1]: Marshall McLuhan, Understanding Media: The Extensions of Man, critical ed., ed. W. Terrence Gordon (Corte Madera, CA: Gingko, 2003), 5.
+[^2]: Ibid., 30.
+[^3]: Ibid., 31.
+[^4]: Ibid., 23.
+[^5]: Ibid., 31.
+[^6]: David Thomson, Have You Seen?: A Personal Introduction to 1,000 Films (New York: Knopf, 2008), 149.

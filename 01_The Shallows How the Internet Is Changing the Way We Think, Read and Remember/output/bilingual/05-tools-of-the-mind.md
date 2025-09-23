@@ -457,37 +457,37 @@ In Plato’s time, and for centuries afterward, that heightened consciousness wa
 - 面对“技术决定论”与“工具主义”的拉锯，我们在实践中如何辨识工具的智性伦理，并作出更有意识的使用选择？
 - 写作与阅读如何在历史上改变了人类的大脑与文化？数字读写是否正在触发类似或全新的神经改造？
 
-[^1]: 对应原书注释，见《Notes》中 Three 条目第 1 条。
-[^2]: 对应原书注释，见《Notes》中 Three 条目第 2 条。
-[^3]: 对应原书注释，见《Notes》中 Three 条目第 3 条。
-[^4]: 对应原书注释，见《Notes》中 Three 条目第 4 条。
-[^5]: 对应原书注释，见《Notes》中 Three 条目第 5 条。
-[^6]: 对应原书注释，见《Notes》中 Three 条目第 6 条。
-[^7]: 对应原书注释，见《Notes》中 Three 条目第 7 条。
-[^8]: 对应原书注释，见《Notes》中 Three 条目第 8 条。
-[^9]: 对应原书注释，见《Notes》中 Three 条目第 9 条。
-[^10]: 对应原书注释，见《Notes》中 Three 条目第 10 条。
-[^11]: 对应原书注释，见《Notes》中 Three 条目第 11 条。
-[^12]: 对应原书注释，见《Notes》中 Three 条目第 12 条。
-[^13]: 对应原书注释，见《Notes》中 Three 条目第 13 条。
-[^14]: 对应原书注释，见《Notes》中 Three 条目第 14 条。
-[^15]: 对应原书注释，见《Notes》中 Three 条目第 15 条。
-[^16]: 对应原书注释，见《Notes》中 Three 条目第 16 条。
-[^17]: 对应原书注释，见《Notes》中 Three 条目第 17 条。
-[^18]: 对应原书注释，见《Notes》中 Three 条目第 18 条。
-[^19]: 对应原书注释，见《Notes》中 Three 条目第 19 条。
-[^20]: 对应原书注释，见《Notes》中 Three 条目第 20 条。
-[^21]: 对应原书注释，见《Notes》中 Three 条目第 21 条。
-[^22]: 对应原书注释，见《Notes》中 Three 条目第 22 条。
-[^23]: 对应原书注释，见《Notes》中 Three 条目第 23 条。
-[^24]: 对应原书注释，见《Notes》中 Three 条目第 24 条。
-[^25]: 对应原书注释，见《Notes》中 Three 条目第 25 条。
-[^26]: 对应原书注释，见《Notes》中 Three 条目第 26 条。
-[^27]: 对应原书注释，见《Notes》中 Three 条目第 27 条。
-[^28]: 对应原书注释，见《Notes》中 Three 条目第 28 条。
-[^29]: 对应原书注释，见《Notes》中 Three 条目第 29 条。
-[^30]: 对应原书注释，见《Notes》中 Three 条目第 30 条。
-[^31]: 对应原书注释，见《Notes》中 Three 条目第 31 条。
-[^32]: 对应原书注释，见《Notes》中 Three 条目第 32 条。
-[^33]: 对应原书注释，见《Notes》中 Three 条目第 33 条。
-[^34]: 对应原书注释，见《Notes》中 Three 条目第 34 条。
+[^1]: Vincent Virga and the Library of Congress, Cartographia (New York: Little, Brown, 2007), 5.
+[^2]: Ibid.
+[^3]: Arthur H. Robinson, Early Thematic Mapping in the History of Cartography (Chicago: University of Chicago Press, 1982), 1.
+[^4]: Jacques Le Goff, Time, Work, and Culture in the Middle Ages (Chicago: University of Chicago Press, 1980), 44.
+[^5]: David S. Landes, Revolution in Time: Clocks and the Making of the Modern World (Cambridge, MA: Harvard University Press, 2000), 76.
+[^6]: Lynn White Jr., Medieval Technology and Social Change (New York: Oxford University Press, 1964), 124.
+[^7]: Landes, Revolution in Time, 92–93.
+[^8]: Lewis Mumford, Technics and Civilization (New York: Harcourt Brace, 1963), 15. The distinguished computer scientist Danny Hillis notes that “the computer, with its mechanistic playing out of predetermined rules, is the direct descendant of the clock.” W. Daniel Hillis, “The Clock,” in The Greatest Inventions of the Past 2,000 Years, ed. John Brockman (New York: Simon & Schuster, 2000), 141.
+[^9]: Karl Marx, The Poverty of Philosophy (New York: Cosimo, 2008), 119.
+[^10]: Ralph Waldo Emerson, “Ode, Inscribed to W. H. Channing,” in Collected Poems and Translations (New York: Library of America, 1994), 63.
+[^11]: Marshall McLuhan, Understanding Media: The Extensions of Man, critical ed., ed. W. Terrence Gordon (Corte Madera, CA: Gingko, 2003), 68. For a more recent expression of this view, see Kevin Kelly, “Humans Are the Sex Organs of Technology,” The Technium blog, February 16, 2007, www.kk.org/thetechnium/archives/2007/02/humans_are_the.php.
+[^12]: James W. Carey, Communication as Culture: Essays on Media and Society (New York: Routledge, 2008), 107.
+[^13]: Langdon Winner, “Technologies as Forms of Life,” in Readings in the Philosophy of Technology, ed. David M. Kaplan (Lanham, MD: Rowman & Littlefield, 2004), 105.
+[^14]: Ralph Waldo Emerson, “Intellect,” in Emerson: Essays and Lectures (New York: Library of America, 1983), 417.
+[^15]: See Maryanne Wolf, Proust and the Squid: The Story and Science of the Reading Brain (New York: Harper, 2007), 217.
+[^16]: H. G. Wells, World Brain (New York: Doubleday, Doran, 1938), vii.
+[^17]: René Descartes, The Philosophical Writings of Descartes, vol. 3, The Correspondence (Cambridge: Cambridge University Press, 1991), 304.
+[^18]: Walter J. Ong, Orality and Literacy (New York: Routledge, 2002), 82.
+[^19]: F. Ostrosky-Solís, Miguel Arellano García, and Martha Pérez, “Can Learning to Read and Write Change the Brain Organization? An Electrophysio-logical Study,” International Journal of Psychology, 39, no. 1 (2004): 27–35.
+[^20]: Wolf, Proust and the Squid, 36.
+[^21]: E. Paulesu, J.-F. Démonet, F. Fazio, et al., “Dyslexia: Cultural Diversity and Biological Unity,” Science, 291 (March 16, 2001): 2165–67. See also Maggie Jackson, Distracted: The Erosion of Attention and the Coming Dark Age (Amherst, NY: Prometheus, 2008), 168–69.
+[^22]: Wolf, Proust and the Squid, 29.
+[^23]: Ibid., 34.
+[^24]: Ibid., 60–65.
+[^25]: Quotations from Phaedrus are taken from the popular translations by Reginald Hackforth and Benjamin Jowett.
+[^26]: Eric A. Havelock, Preface to Plato (Cambridge, MA: Harvard University Press, 1963), 41.
+[^27]: Ong, Orality and Literacy, 80.
+[^28]: See Ong, Orality and Literacy, 33.
+[^29]: Ibid., 34.
+[^30]: Eric A. Havelock, The Muse Learns to Write: Reflections on Orality and Literacy from Antiquity to the Present (New Haven, CT: Yale University Press, 1986), 74.
+[^31]: McLuhan, Understanding Media, 112–13.
+[^32]: Ibid., 120.
+[^33]: Ong, Orality and Literacy, 14–15.
+[^34]: Ibid., 82.

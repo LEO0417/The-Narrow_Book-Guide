@@ -1,162 +1,132 @@
-# 《浅薄》内容处理规范 v0.4
+# 多源文本翻译处理规范 v1.1
 
-## 目标
-- 逐章拆分英文原文，输出独立的 Markdown 文件，并确保章节顺序与目录一致。
-- 针对每个章节、旁支（Digression）及附录（Notes、Further Reading、Acknowledgments）制作英中对照文档，包含导读、双版本中文翻译、关键概念与衍生讨论。
-- 持续维护本规范，记录约定、术语与未决事项，供后续同步调整使用。
+## 使用场景
+- 适用于对书籍、论文、报告、访谈、长篇文章、PDF 汇编等多种载体进行系统化拆解与翻译。
+- 支持单次项目（单本书）与持续项目（多份材料）并行执行，强调流程复用与成果沉淀。
+- 可根据任务复杂度调整深度：快速评估可精简步骤，长期项目建议完整执行。
 
-## 数据源
-- 原始文件：`01_The Shallows How the Internet Is Changing the Way We Think, Read and Remember.txt`
-- 文本结构：含正式章节、若干 Digression（旁支/番外）、Notes、Further Reading、Acknowledgments 以及末尾重复目录（可忽略）。
+## 核心目标
+- 构建统一的拆解、翻译、审校工作流，保证跨项目一致性与可追溯性。
+- 输出结构化成果：原文拆分、双语对照稿、术语表、注释与版本记录。
+- 支撑团队协作：提供命名、分工、质检、变更管理等约定。
 
-## 分章与编号约定
-- 以目录出现的顺序为基准，按两位数字编号（`01`、`02`……），保持与原始章节/旁支对应。
-- 建议顺序及命名：
-  | 序号 | 原文标题 | 说明 |
-  | --- | --- | --- |
-  | 01 | Prologue — The Watchdog And The Thief | 序言 |
-  | 02 | Hal And Me | Chapter One |
-  | 03 | The Vital Paths | Chapter Two |
-  | 04 | A Digression On What The Brain Thinks About When It Thinks About Itself | Digression（附 Chapter Two） |
-  | 05 | Tools Of The Mind | Chapter Three |
-  | 06 | The Deepening Page | Chapter Four |
-  | 07 | A Digression On Lee de Forest And His Amazing Audion | Digression（附 Chapter Four） |
-  | 08 | A Medium Of The Most General Nature | Chapter Five |
-  | 09 | The Very Image Of A Book | Chapter Six |
-  | 10 | The Juggler's Brain | Chapter Seven |
-  | 11 | A Digression On The Buoyancy Of IQ Scores | Digression（附 Chapter Seven） |
-  | 12 | The Church Of Google | Chapter Eight |
-  | 13 | Search, Memory | Chapter Nine |
-  | 14 | A Digression On The Writing Of This Book | Digression（附 Chapter Nine） |
-  | 15 | A Thing Like Me | Chapter Ten |
-  | 16 | Epilogue — Human Elements | 结语 |
-  | 17 | Notes | 注释汇总 |
-  | 18 | Further Reading | 延伸阅读 |
-  | 19 | Acknowledgments | 致谢 |
-- 编号变动请在此表同步更新。
+## 项目准备
+- **范围界定**：整理待处理材料清单，确认优先级、交付形式、截止时间。
+- **敏感性评估**：记录版权、隐私、机密级别；需要额外授权时同步标注。
+- **格式清单**：收集所有原始文件（电子书、PDF、音频转写等），记录来源与版本。
+- **工具约定**：明确使用的编辑器、翻译辅助工具、术语管理方案、版本控制策略。
 
-## 目录结构（建议）
+## 文件与目录建议
 ```
-The Narrow_Book Guide/
+project-root/
 ├─ docs/
-│  └─ processing_spec.md
-├─ source/
-│  └─ original_split/        # 原文逐章 Markdown
-├─ output/
-│  ├─ bilingual/             # 中英双语版
-│  └─ assets/                # 后续可能需要的附加资料
-└─ ...（其他原始文件）
+│  ├─ processing_spec.md              # 本规范（通用版）
+│  ├─ glossary.md                     # 术语表与译名约定
+│  └─ templates/                      # 可复用模板（可选）
+├─ <material-folder>/                 # 以原文件名或项目代号命名
+│  ├─ <original-files>                # 原文文件直接置于此层
+│  ├─ segmented/                      # 拆分后的原文 Markdown/文本
+│  ├─ output/                         # 译稿与衍生成果
+│  │  ├─ bilingual/                   # 中英对照/多语稿
+│  │  ├─ summaries/                   # 导读、摘要、可视化材料
+│  │  └─ assets/                      # 图片、表格、脚注补充资料
+│  └─ processing_spec.md              # 该项目的专项规范（命名可与本文件一致）
+├─ <next-material>/...
+└─ shared/                            # 脚本、公共配置、日志（视需求设立）
 ```
-- `source/original_split/NN-<slug>.md`：仅包含英文原文，保留段落结构。
-- `output/bilingual/NN-<slug>.md`：双语版及增量内容。
-- `<slug>` 使用小写字母与连字符，依据章节英文标题生成。
+- `<material-folder>` 建议直接采用主原文文件名或 `YYYYMMDD-主题` 形式，便于按照材料归档。
+- 每个材料夹层至少包含原文主文件、`segmented/` 与 `output/`。其他如 `reviews/`、`logs/` 可按需增设。
+- 项目专项规范放在对应材料夹层（如 `<material-folder>/processing_spec.md`），通用规范保持在 `docs/`。
+- 若需多语种输出，可在 `output/` 内新增 `fr/`、`en/` 等语言子目录。
 
-### 文件命名与 Frontmatter 约定
-- 编号使用两位字符串：在双语文档中 `number: "01"`（字符串）以便排序稳定；原文文件可为数值或字符串。
-- 统一字段建议：
-  - 原文文件：`number`、`title`、`slug`（可选）、`kind`、`source`。
-  - 双语文件：`number`、`title`、`slug`、`kind`、`source`、`status`（默认 `draft`）。
-  - `kind` 取值：`prologue`/`chapter`/`digression`/`epilogue`/`appendix`。
+## 元数据与命名规则
+- 文件 frontmatter 推荐包含：
+  - `id`：全局唯一标识，建议 `项目代号-章节号` 格式。
+  - `title`：原文标题。
+  - `source`：材料来源（书名、报告名称、URL 等）。
+  - `kind`：`chapter`/`section`/`appendix`/`interview` 等分类。
+  - `status`：`draft`/`in_review`/`approved`。
+  - `contributors`：责任人列表。
+  - `notes`：特殊说明（如删节、图表待补充）。
+- 章节/片段编号使用两位或三位数字串联，保持可排序性，如 `01-Intro`、`001-Executive-Summary`。
+- 统一 slug 生成策略（小写连字符），便于脚本化处理。
 
-## Markdown 模板建议
-### 原文文件（示例）
-```markdown
----
-number: 01
-title: "Prologue — The Watchdog And The Thief"
-kind: "prologue"
-source: "The Shallows"
----
+## 工作流总览
+1. **原文采集与清洗**
+   - 校验文件完整性（页码缺失、字符损坏）。
+   - 若为 PDF/扫描件，进行 OCR 并人工校对特殊符号、公式、表格。
+   - 去除与内容无关的目录、版权页、广告页。
+2. **结构拆解**
+   - 按章节/小节/段落拆分成 Markdown 或纯文本，保留原始顺序。
+   - 对无明显结构的材料（如访谈）先建立逻辑段落划分（时间节点、主题转折等）。
+   - 记录拆分策略与异常情况（如跨页脚注、图表位置）。
+3. **任务分配与排期**
+   - 为每个拆分单元指定负责人、预计完成时间、交付物类型。
+   - 在任务看板或日志中登记状态（待处理、进行中、待审、完成）。
+4. **翻译阶段**
+   - **直译草稿**：逐段对齐原文，确保信息完整；保留原文编号、引用、脚注。
+   - **信息核对**：比对专有名词、日期、数据，必要时查阅外部资料并记录引用。
+   - **意译润色**：在完整覆盖基础上提升可读性，标注不可直译的文化用语或双关。
+   - **文档同步**：直译与意译可在同一文件的不同区块，或分别存储，但必须建立段落对应关系。
+5. **审校与质检**
+   - 自检：译者检查段落对齐、术语一致、格式统一。
+   - 同行评审：第二人根据核对清单审阅，记录修改建议与风险。
+   - 终校：项目负责人确认内容、风格、注释与法律合规性。
+   - 质检表最少包含：信息覆盖率、术语准确度、语法流畅度、格式一致性、注脚映射。
+6. **交付与归档**
+   - 生成最终稿（PDF/Markdown/Word 等），带版本号与日期。
+   - 更新术语表、决定事项、未决议题；归档至版本控制仓库或知识库。
+   - 若需公开发布，准备摘要、导读、封面图、版权声明等附属材料。
 
-# Prologue — The Watchdog And The Thief
+## 翻译与编辑标准
+- **段落对齐**：所有译文段落需可追溯至原文段落；如合并段落需在注释中说明原因。
+- **术语策略**：
+  - 首次出现的术语使用“中文（英文原词）”；术语表维护中文、英文、缩写、备注列。
+  - 同一项目内术语管理由指定负责人定期更新，避免个人偏差。
+- **引文与数据**：
+  - 保留原始引号、引用符号；如需意译引用，保留原文并附译文或说明。
+  - 数据单位、货币、度量衡需转换时，列出原始值与换算依据。
+- **注脚/尾注**：统一使用 Markdown footnote；必要时附原文页码或链接。
+- **图表处理**：
+  - 图片另存项目文件夹下的 `output/assets/` 并在文档中引用相对路径。
+  - 表格尽量转换为 Markdown；复杂表格可附 CSV/Excel 并在正文注明。
+- **语体与风格**：根据目标受众设定（学术/大众/媒体），在项目说明中固定语体基调。
+- **多轮版本**：
+  - 版本号采用 `v主.次.patch`（例如 `v1.2.0`：主结构；`patch` 用于错别字/格式修复）。
+  - 每次发布记录修改摘要与影响范围。
 
-<English paragraphs, preserving original line breaks where sensible>
-```
-- Frontmatter 方便后续自动化处理，可按需扩展（例如添加 `word_count`、`notes` 字段）。
-- 保留原段落，去除多余空行；引文使用 Markdown 引用块。
+## 质量保障清单
+- 原文与译文段落是否一一对应？
+- 术语表是否更新并引用？
+- 注脚/引用链接是否有效？
+- 数据与专有名词是否核对？
+- 风格指南（敬语、语态、格式）是否一致？
+- 文档 frontmatter 与任务平台状态是否同步？
+- 复核意见是否全部闭环或注明未解决项？
 
-### 双语文件（示例）
-```markdown
----
-number: "01"
-title: "Prologue — The Watchdog And The Thief"
-slug: "prologue-the-watchdog-and-the-thief"
-kind: "prologue"
-source: "The Shallows"
-status: "draft"
----
+## 变更与决策记录
+- 特殊译法、删节、文化注释需记录在项目文件夹下的 `logs/decisions.md` 或等效文件。
+- 讨论结论应包含：时间、参与者、议题、决策、影响范围、后续行动人。
+- 若变更影响既往章节，需在任务看板上创建追踪项并指定负责人回溯修订。
 
-# Prologue — The Watchdog And The Thief
+## 角色划分（可选）
+- **PM/协调人**：维护项目排期、版本、沟通。
+- **译者**：完成直译、意译、术语提交。
+- **审校者**：二审或终审，关注一致性与质量。
+- **研究支持**：提供背景资料、专业术语核对。
+- **排版发布**：整理最终交付物、生成摘要与配套素材。
 
-## 导读
-> （待补充：概述本章核心观点、阅读路径或背景提示。）
+## 自动化与脚本建议
+- 使用脚本批量生成章节模板、校验 frontmatter、检查未完成段落。
+- 建立术语表导入导出工具，实现多项目共享与更新提醒。
+- 引入变更日志生成器，自动汇总最近修改与责任人。
+- 按需为 OCR 或 PDF 解析引入自动清洗流程（去除页眉、分页符、重复内容）。
 
-## English Original
-<段落逐段拷贝原文>
-
-## 中文翻译·直译
-<逐段直译，严守原句结构与信息点。>
-
-## 中文翻译·意译
-<在保持核心信息前提下适度润色，可优化语序、逻辑衔接与文化表达。>
-
-## 关键概念
-- `Term` — 简短释义 / 中文说明（必要时附英文原词）。
-
-## 衍生讨论
-- 讨论话题 1：<要点或延伸问题>
-- 讨论话题 2：<……>
-```
-- 两个中文版本需与英文段落一一对应，可使用段落编号或引用确保对齐。
-- Digression 与附录页面同样遵循上述模板。
-
-## 翻译与编辑规范
-- **意译两步**：先“完整覆盖”——逐段复制直译内容确保信息不丢失；再“逐段润色”——按自然中文表达改写每段，保持与英文段落一一对应。
-- **双版本输出**：先完成直译版以确保信息完整，再在意译版中适度润色；若有删补请用注释说明理由。
-- **逐段对齐**：直译与意译均需与英文原文逐段对应；不得合并或省略段落（除非明确标注并说明理由）。
-- **术语对照**：首次出现的专有名词，在中文释义后括号保留英文，如“神经可塑性（neuroplasticity）”。
-- **引文/诗歌**：使用 Markdown 引用块，必要时保留原标点与换行。
-- **脚注**：使用 Markdown footnote 语法 `[^1]`，在文末集中列出，可在双语段落中复用同一编号。
-- **复核流程**：翻译完成后建议校对英中文对照、术语一致性及格式（标题层级、列表、引用等）。
-- **意译覆盖**：意译版需完整复述原段落信息，篇幅可压缩但不得遗漏核心事实、论据与例证，必要时可合并数段，但应维持与直译段落一一对照。
-- **意译流程**：先为每个英文段落列出要点，再撰写最终意译；完成后自检意译字数不少于直译的 60%，并确认所有引用、案例与论断已被涵盖。
-
-### 注脚与《Notes》对齐
-- 保留原书注脚的相对编号（如 `[^1]`、`[^2]`），并在文末注明对应到《Notes》中的条目位置，格式示例：
-  - `[^1]: 对应原书注释，见《Notes》中 Prologue 条目第 1 条。`
-  - `[^1]: 对应原书注释，见《Notes》中 One 条目第 1 条。`
-  - `[^1]: 对应原书注释，见《Notes》中 Two 条目第 1 条。`
-- 章节与《Notes》标题映射：
-  - Prologue → Prologue；Chapter One（Hal And Me）→ One；Chapter Two（The Vital Paths）→ Two；以此类推。
-  - Digression 与附录页面同样在注脚说明中标注其所附属的章节或自身标题。
-
-## 工作流建议
-1. 依据章节表提取英文原文至 `source/original_split/`（已完成）。
-2. 为每章建立双语模板（`output/bilingual/`），填入导读与 English Original。
-3. 翻译阶段：
-   - 直译：逐段直译并落注脚。
-   - 意译：先“完整覆盖”（复制直译确保全量），再逐段润色为自然中文表达。
-4. 增量编辑：补充关键概念、衍生讨论、必要的译者注。
-5. 质量检查：
-   - 段落一一对齐；意译长度自检≥直译 60%；术语与专有名词一致。
-   - 注脚映射到《Notes》对应条目，格式统一。
-6. 记录版本变更与术语统一在本规范文件。
-
-## 已确认事项
-- “导读”作为每章开头的摘要/阅读提示，不使用“倒读”表述。
-- Digression（旁支章节）与主章节、附录一并翻译并生成双语文档。
-- Notes、Further Reading、Acknowledgments 需与其他章节同等处理。
-- 中文翻译需提供直译与意译两个版本。
-
-## 当前进度（备忘）
-- 已拆分原文并生成 `source/original_split/01–19`。
-- 已生成并填充 01–03 章的双语模板与内容（导读、直译、意译、概念/讨论、注脚对齐）。
-
-## 待确认事项
-- 暂无；如后续有新增要求请在此处记录。
+## 与具体项目的对接
+- 在每个 `<material-folder>/processing_spec.md` 中补充项目特定约定（例如章节命名、额外输出需求），并引用本规范。
+- 当项目需要新增流程（如多语对照、音频校对），应先在本规范中扩展通用做法，再在项目补充细则中细化执行步骤。
+- 若某一步骤被项目特例化（例如无需双语输出），必须留下书面说明和影响评估。
 
 ## 版本记录
-- v0.4：补充 frontmatter 统一字段、逐段对齐与注脚映射规范，完善工作流与质检清单，并记录当前进度。
-- v0.3：补充意译覆盖与流程要求，设定意译长度与信息保留自检标准。
-- v0.2：更新导读术语，明确 Digression 与附录翻译要求，新增双版本翻译规范。
-- v0.1：建立初版规范草案。
+- v1.1：改为“材料为单位”的目录结构，明确项目专项规范存放位置。
+- v1.0：建立多源翻译通用流程，涵盖准备、拆解、翻译、质检、归档等全流程要求。

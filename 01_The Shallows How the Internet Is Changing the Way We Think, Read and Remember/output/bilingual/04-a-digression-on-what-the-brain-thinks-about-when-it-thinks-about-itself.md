@@ -66,4 +66,4 @@ That was certainly how I felt when I began to worry that my use of the Internet 
 - 为什么我们倾向于把技术与身体（/大脑）割裂成“工具 vs. 自我”的二分？
 - 还有哪些现代隐喻（计算机、云、网络）正悄然塑形我们对大脑与心智的理解？
 
-[^1]: 对应原书注释，见《Notes》中“a digression ON WHAT THE BRAIN THINKS ABOUT WHEN IT THINKS ABOUT ITSELF”第 1 条。
+[^1]: Quotations from Aristotle’s The Parts of Animals are from William Ogle’s much-reproduced translation.
