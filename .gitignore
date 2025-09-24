@@ -28,3 +28,10 @@ node_modules/
 *.swp
 *.swo
 *.tmp
+tmp_*.txt
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc

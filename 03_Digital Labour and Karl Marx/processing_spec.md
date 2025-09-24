@@ -1,110 +1,90 @@
----
-title: "Digital Labour and Karl Marx 项目说明"
-version: "v1.0.0"
-status: "active"
-last_updated: "2025-09-23"
-contributors:
-  - name: "待定"
-    role: "项目负责人"
-  - name: "待定"
-    role: "翻译与审校"
-source_material:
-  title: "Digital Labour and Karl Marx"
-  author: "Christian Fuchs"
-  original_publication_year: 2014
-  repository_folder: "03_Digital Labour and Karl Marx"
----
+# 《数字劳动与卡尔·马克思》处理规范 v0.2
 
-# 1. 项目概览
-- **项目目标**：围绕 Christian Fuchs《Digital Labour and Karl Marx》，构建完整的中文知识输出，包括译文、导读、术语表与研究笔记，服务于“数字劳动”主题的学习与传播。
-- **核心关注**：数字劳动的概念演进、马克思主义劳动价值论的当代应用、全球 ICT 产业链劳动形态（矿工、硬件装配、社交媒体平台用户等）。
-- **团队构成**：推荐至少配置项目负责人、首席译者、审校、研究支持与排版发布五个角色；具体分工须在任务看板上确认。
-- **当前进度**：`segmented/` 已完成首章原文抽取；译稿与术语表待建立。
+## 目标
+- 以章节为单位拆分原文 Markdown，并保留完备的 frontmatter 以支持自动化处理。
+- 为直译、意译两种中文输出建立独立目录与模板，保证信息覆盖、术语一致与版式可追溯。
+- 记录从拆分、翻译到 PDF 排版的全过程经验，便于后续材料复用。
+- 建立可复检的校验清单（参见 `processing_spec_tests.md`），确保交付品质稳定。
 
-# 2. 源材料与版权
-- 原文来源：Routledge 2014 年出版的英文版《Digital Labour and Karl Marx》，仓库内文件 `数字劳动英文论文1：9781315880075_previewpdf.pdf`。
-- 使用范围：仅限内部研究与学习，禁止未经授权的公开传播；如需发表译文，须补充版权核查与授权记录。
-- 参考资料：鼓励补充 Fuchs 其他著作、数字劳动研究论文与相关政策文件，统一归档至 `03_Digital Labour and Karl Marx/output/assets/refs/`（目录待创建）。
+## 数据源
+- 原始文件：`DIGITAL LABOUR AND KARL MARX.pdf`
+- 来源说明：Christian Fuchs 著《Digital Labour and Karl Marx》电子版（存放于本项目文件夹）。
+- OCR 状态：原始 PDF 可直接提取文字，无需额外 OCR。
 
-# 3. 交付物清单
-| 交付物 | 说明 | 目标交付时间 | 负责人 |
-| --- | --- | --- | --- |
-| `output/bilingual/01-introduction.md` | 第一章中英对照稿，保留段落编号与脚注 | T+10 工作日 | 待定 |
-| `output/summaries/overview.md` | 全书导读，1000-1500 字，突出数字劳动关键框架 | T+15 工作日 | 待定 |
-| `output/assets/figures/` | 与书中图表对应的可编辑文件（CSV/Markdown） | 视章节进度而定 | 待定 |
-| `docs/terms/digital-labour-glossary.md` | 术语表，记录中英文、释义、来源页码 | T+12 工作日 | 待定 |
-| `logs/decisions.md` | 重大翻译决策与审批记录 | 持续更新 | 项目负责人 |
+## 内容范围
+- 当前 PDF 覆盖内容：封面、版权信息、目录、致谢、第一章《Introduction》（含 1.1、1.2）。
+- 未收录章节：目录所列 Part I、Part II 及后续章节；待获取完整版后按本规范扩展。
 
-> 注：“T”为正式启动日。实际排期需由 PM 在看板中确认，并在每次会议后更新。
+## 拆分约定
+- 章节编号使用两位数字：`01` 对应《Introduction》；后续章节沿用 `02`、`03`。
+- 原文 Markdown：统一命名 `segmented/NN-<slug>.md`，frontmatter 包含 `number`、`title`、`slug`、`kind`、`source`。
+- 直译 / 意译 Markdown：统一放置于 `output/literal`、`output/paraphrase`，frontmatter 新增 `status`、`lang`、`translation` 字段描述翻译形态。
+- 字幕、脚注、引用仍使用 Markdown 原生语法；若出现脚注，统一转成 `[^n]` 格式。
 
-# 4. 仓库结构约定
+## 清洗与格式
+- 保留目录以供参考，但不单列输出。
+- 处理跨行断字与连字符（如 `digi- tal` → `digital`），合并不必要换行。
+- 将特殊排版符号转换为 ASCII：`—`→`--`，`–`→`-`，`ﬁ`/`ﬂ`→`fi`/`fl` 等。
+- 删除页眉页脚与多余空格，保留段落之间的空行。
+
+## 输出成果结构
 ```
 03_Digital Labour and Karl Marx/
-├─ segmented/                         # 原文拆分稿（保持与源段落对齐）
-│  └─ 01-digital-labour-and-karl-marx.md
-├─ output/
-│  ├─ bilingual/                      # 中英双语稿，命名按章节编号
-│  ├─ summaries/                      # 导读、摘要、思维导图
-│  ├─ notes/                          # 研究笔记、引用标注
-│  └─ assets/
-│     ├─ figures/                     # 重新绘制或提取的图表
-│     └─ refs/                        # 参考资料扫描件、补充阅读
-├─ processing_spec.md                 # 项目说明（本文档）
-└─ logs/
-   ├─ daily.md                        # 日常进度记录（可选）
-   └─ decisions.md                    # 变更与决策记录
+├─ DIGITAL LABOUR AND KARL MARX.pdf
+├─ processing_spec.md
+├─ processing_spec_tests.md
+├─ segmented/
+│  └─ 01-introduction.md
+└─ output/
+   ├─ literal/
+   │  ├─ 01-1-1-the-need-for-studying-digital-labour.md
+   │  ├─ 01-1-2-the-disappearance-and-return-of-karl-marx.md
+   │  ├─ 01-introduction-literal.md
+   │  └─ 01-introduction-literal.pdf
+   ├─ paraphrase/
+   │  ├─ 01-1-1-the-need-for-studying-digital-labour.md
+   │  ├─ 01-1-2-the-disappearance-and-return-of-karl-marx.md
+   │  ├─ 01-introduction-paraphrase.md
+   │  └─ 01-introduction-paraphrase.pdf
+   └─ bilingual/        # 预留；待引入双语对照模板时启用
 ```
-- 所有新增 Markdown 文件需包含 frontmatter，字段至少包括 `number`/`title`/`status`/`contributors`。
-- 与其他项目共享的模板、脚本放置在仓库 `shared/` 或 `docs/templates/`，避免重复维护。
 
-# 5. 工作流说明
-## 5.1 前期准备
-1. 校验 `segmented/01-digital-labour-and-karl-marx.md` 的段落完整性，记录分页、脚注、图表位置。
-2. 制定术语初稿：识别“数字劳动”“剥削”“价值链”等关键概念，查询既有翻译惯例，写入术语表草稿。
-3. 搭建任务看板（Notion/Trello/GitHub Projects 皆可），引入以下字段：`章节`、`任务类型`、`负责人`、`截止日期`、`进度`、`风险`。
+## 流程总结
+### 2024-02-03 · 直译 / 意译 PDF 交付路线
+1. **拆分与清洗**：基于 `segmented/01-introduction.md` 建立直译、意译子文档，确保段落顺序与原文对齐。
+2. **直译产出**（`output/literal/`）：逐段保证信息点完整，保留原始数据、引用与注释。合并章节后生成 `01-introduction-literal.md`。
+3. **意译产出**（`output/paraphrase/`）：在确保信息覆盖的前提下进行语言润色，并补充背景、转义解释。形成汇总稿 `01-introduction-paraphrase.md`。
+4. **PDF 排版**：使用 `pandoc` + `xelatex`，设定字体 `Songti SC`、行距 1.3、页边距 2.5 cm，并生成自动目录与编号。命令示例：
+   ```bash
+   pandoc <markdown> -o <pdf>      --pdf-engine=xelatex      -V mainfont='Songti SC'      -V geometry:margin=2.5cm      -V fontsize=12pt      -V linestretch=1.3      -N --toc
+   ```
+5. **版本留痕**：直译与意译保持分目录存放；所有 Markdown 都在 frontmatter 中标注 `translation: literal|paraphrase`，便于后续脚本过滤。
 
-## 5.2 翻译与内容生产
-- **直译层**：逐段翻译，严格对齐原文，使用 Markdown 表格或并排段落实现对照输出；标注页码及引用来源。
-- **意译层**：在直译完成后处理，强调中文可读性，可适度拆分长句，但需在注释中保持与原文段落的映射关系。
-- **注释层**：解释专业术语、历史背景、数据来源；建议采用 Markdown footnote 并同时更新 `notes/`。
-- **研究笔记**：将延伸阅读、交叉引用、案例比较等内容整理为 `output/notes/` 下的专题文档。
+### 历史参考 · 《浅薄》（TXT）项目
+- **数据形态**：原始文本为纯 TXT，章节、旁支、附录依次排布。
+- **处理流水**：
+  1. 拆分为 `segmented/NN-<slug>.md`，记录 frontmatter。
+  2. 在 `output/bilingual/` 生成导读、直译、意译、关键概念与衍生讨论模块，保持逐段对齐。
+  3. 维护术语表、变更记录与进度看板，确保多章节协作可追溯。
+- **迁移到 PDF 项目时的借鉴**：沿用 frontmatter 结构、对齐策略与双版本译文的写作顺序；新增直译 / 意译分别成册的排版流程。
 
-## 5.3 质检流程
-1. **自检**：译者完成自查表，确认术语一致性、段落对齐、格式规范。
-2. **互审**：第二名成员进行对照审校，使用“建议/问题/待确认”三列记录；审校意见需在 48 小时内闭环。
-3. **终审**：项目负责人重点审核论述逻辑、术语统一、版权声明与风格一致性。
-4. **发布回合**：终审通过后生成 `v主.次.patch` 版本号，并在 `logs/decisions.md` 内记录摘要和影响范围。
+## 校验用例汇编
+- 详见《processing_spec_tests.md》；包含文件结构、frontmatter、翻译对齐、PDF 生成等可重复执行的检查脚本/步骤。
 
-# 6. 术语与风格基线
-- 术语首次出现时采用“中文（英文原词）”格式，后续如无歧义可仅保留中文。
-- 引用马克思、恩格斯原著概念时，优先采用《马克思恩格斯全集》中官方译法，并在术语表中附页码。
-- 文风保持学术与政策解读兼顾：句式精炼、逻辑清晰，必要时使用要点列表辅助阅读。
-- 数据单位与货币换算需同时给出原始值与换算依据；涉及年份的历史资料推荐在脚注注明来源。
+## 当前进度
+- [x] 建立项目目录与处理规范。
+- [x] 拆分《Introduction》原文。
+- [x] 完成 1.1、1.2 直译 Markdown。
+- [x] 完成 1.1、1.2 意译 Markdown。
+- [x] 生成直译合订 PDF。
+- [x] 生成意译合订 PDF。
+- [ ] 引入双语模板并回填导读/术语（待后续阶段）。
 
-# 7. 工具配置建议
-- 文本处理：VS Code + Markdown All in One；批量校验 frontmatter 可使用自定义 Node/Python 脚本。
-- 术语管理：Google Sheets 或 csv 格式，提供拼写校验与变更追踪；每次版本更新时导出静态副本置于 `docs/terms/`。
-- OCR/清洗：若后续引入扫描版章节，可使用 `ocrmypdf` + `pypdf` 脚本；输出前需人工校对特殊符号。
-- 版本控制：采用 Git 分支模式，特性分支命名 `feature/<chapter>-<task>`；合并前通过 `lint`/`spell-check` 自检脚本。
+## 待办与风险
+- 仍需确认是否能获取全书 PDF；若仅有第一章，应在成果说明中强调范围限制。
+- 后续章节加入时需同步更新直译 / 意译合订稿并重新生成 PDF。
+- 一旦引入双语模板，需扩展校验用例覆盖双语排版。
 
-# 8. 风险与缓解
-- **版权风险**：译稿对外发布前需完成授权核查；未获授权期间限制访问权限。
-- **术语不一致**：建立每周例会清单，对重点术语达成共识并同步更新术语表。
-- **进度拖延**：PM 在周会中更新燃尽图，若某章节延期超过 2 个工作日，立即调整资源或缩减当周目标。
-- **资料缺失**：收集不到原书图表时，记录缺口并在 `issues/` 中创建条目，标注所需页码。
-
-# 9. 提交与发布规范
-- 每次提交前运行 `scripts/check_frontmatter.py`（待实现）校验必填字段；脚本缺失时需人工确认。
-- Git 提交信息格式推荐：`[DLKM] <章节/模块>: <概要>`，例如 `[DLKM] intro: add bilingual draft`
-- 合并请求描述需包含：修改摘要、影响范围、检查清单结果、未解决事项。
-- 发布版本在 `output/` 目录生成 `release-notes-vX.Y.Z.md`，概述本轮完成的章节与剩余风险。
-
-# 10. 协作与沟通
-- 例会频率建议：每周一次项目例会（回顾进度 + 下周计划），翻译小组根据需求加开同步会。
-- 会议纪要、决策与行动项统一在 `logs/daily.md` 维护，并在 24 小时内补齐。
-- 外部协作（学术顾问、行业专家）需提前准备读稿提纲与具体问题，反馈纳入 `notes/`。
-
-# 11. 版本记录
-- **v1.0.0 (2025-09-23)**：建立项目专用说明文档，明确交付物、流程、目录与风险控制。
-
-> 如需调整本说明，请提交 PR 并在 `版本记录` 中追加条目，确保团队对变更有完整追踪。
+## 版本记录
+- v0.2（2024-02-03）：补充直译/意译 PDF 工作流、历史参考与校验用例链接，更新成果结构与进度。
+- v0.1：创建初版规范，记录拆分与清洗规则。
